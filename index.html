@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Техника безопасности на рабочем месте</title>
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ Техника безопасности</h1>
+        <p class="subtitle">на рабочем месте</p>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+
+        <div id="quizContainer">
+            <!-- Вопросы будут генерироваться JavaScript -->
+        </div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="score-circle" id="scoreCircle">0%</div>
+            <div class="result-message" id="resultMessage"></div>
+            <div class="result-details" id="resultDetails"></div>
+            <button class="btn-restart" onclick="restartTest()">Пройти тест заново</button>
+        </div>
+
+        <div class="buttons" id="navigationButtons">
+            <button class="btn-prev" id="btnPrev" onclick="prevQuestion()" style="visibility: hidden;">← Назад</button>
+            <button class="btn-next" id="btnNext" onclick="nextQuestion()" disabled>Далее →</button>
+        </div>
+    </div>
+
+    <!-- Подключение скрипта -->
+    <script src="script.js" defer></script>
+</body>
+</html>
